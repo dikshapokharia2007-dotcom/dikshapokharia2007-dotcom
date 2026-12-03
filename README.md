@@ -86,11 +86,13 @@ A Machine Learning project developed during NIELIT Summer Training to predict em
 
 
 ---
+
+---
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dikshapokharia2007-dotcom&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshapokharia2007-dotcom&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=dikshapokharia2007-dotcom&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dikshapokharia2007-dotcom&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
