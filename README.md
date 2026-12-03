@@ -84,15 +84,19 @@ A Machine Learning project developed during NIELIT Summer Training to predict em
 
 ---
 
-## 📊 GitHub Statistics
-
-![Diksha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dikshapokharia2007-dotcom&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dikshapokharia2007-dotcom&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=dikshapokharia2007-dotcom&theme=tokyonight&hide_border=true)
 
 ---
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dikshapokharia2007-dotcom&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshapokharia2007-dotcom&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dikshapokharia2007-dotcom&theme=tokyonight&hide_border=true" />
+</p>
+
 
 ## 🤝 Connect With Me
 
